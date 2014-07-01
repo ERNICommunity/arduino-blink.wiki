@@ -10,6 +10,17 @@ You will learn how to
 * create responsive event driven embedded applications based on the Arduino platform
 
 ## Prerequisites
+
+### Github account
+Create an account on https://github.com
+* install your public ssh key into this account (see also https://wiki.erninet.ch/display/SWi/Git+Repositories#GitRepositories-SSHKeyGeneration)
+* send an e-mail to [dieter.niklaus@erni.ch](mailto:dieter.niklaus@erni.ch?subject="Lintilla Github Account") with your github.com user name
+* you receive a confirmation as soon as the user name has been added to the lintilla.embedded contributors list
+
+Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
+
+This line has to have the following format: ssh-rsa <base64-content> you@somehost
+
 ### Java Runtime
 You have to have installed Java JRE 1.7 in order to get the Eclipse workbench (Luna) running.
 
