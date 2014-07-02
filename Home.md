@@ -17,7 +17,7 @@ While following this tutorial, you will create a blinking LED application on the
 
 ### Github account
 Create an account on https://github.com
-* install your public ssh key into this account (see also https://wiki.erninet.ch/display/SWi/Git+Repositories#GitRepositories-SSHKeyGeneration)
+* install your public ssh key into this account
 * send an e-mail to [dieter.niklaus@erni.ch](mailto:dieter.niklaus@erni.ch?subject="Lintilla Github Account") with your github.com user name
 * you receive a confirmation as soon as the user name has been added to the lintilla.embedded contributors list
 
