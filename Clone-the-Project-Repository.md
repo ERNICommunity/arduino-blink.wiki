@@ -10,6 +10,9 @@ Select your own account in the pop-up window:
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/02_clone_arduino-blink_template-select_target_account.png)
 
 # Clone your Project Repository to your Disk
+Change into your own repository:
+
+`https://github.com/<your-account-name>/arduino-blink`
 
 ## Select SSH
 On the right hand side select SSH as the Git URL format to be used:
@@ -20,13 +23,33 @@ On the right hand side select SSH as the Git URL format to be used:
 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/04_arduino-blink_clone_from_github_own_account_with_TortoiseGit-copy_URL.png)
 
-## Clone with TortoiseGit
+## Clone with TortoiseGit or Git shell
 On your PC create the following folder:
 
 `C:\git\arduino-projects`
 
-In this folder, use TortoiseGit to clone:
+In this folder, use the following command...
+
+`git clone --recursive git@github.com:<your-account-name>/arduino-blink.git C:\git\arduino-projects\arduino-blink`
+
+or TortoiseGit to clone:
 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/05_arduino-blink-clone_from_github_own_account_with_TortoiseGit.png)
 
-Note: don't forget to tick the _Recursive_ box!
+In the URL field paste the copied URL (`git@github.com:<your-account-name>/arduino-blink.git`)
+
+**Note: don't forget to tick the _Recursive_ box!**
+
+# Workspace Preparations
+After cloning, run the following batch:
+
+`C:\git\arduino-projects\arduino-menusystem-test\prepare-workspace.bat`
+
+This downloads and installs all needed tools to build this and work on this project using Eclipse CDT together with the Eclipse Arduino Plugin, unless the tools are already installed at the following locations:
+
+    Arduino IDE Version 1.5.2: C:\git\arduino-projects\Tools\arduino_revs\arduino-1.5.2
+    Eclipse Arduino Workbench Version 2014-07-01_13-49-13: C:\git\arduino-projects\Tools\eclipseArduino_revs\win64.2014-07-01_13-49-13\eclipseArduino
+
+Run the Eclipse Arduino Workbench with this batch:
+
+`C:\git\arduino-projects\arduino-menusystem-test\eclipseArduino.bat`
