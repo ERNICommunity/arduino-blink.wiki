@@ -65,6 +65,4 @@ Run the Eclipse Arduino Workbench with this batch:
 
 
 ***
-Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
- - 
-Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki)
+Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations) - Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki)
