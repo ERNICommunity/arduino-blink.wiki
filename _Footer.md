@@ -1,1 +1,1 @@
-Clone the Project Reopsitory
+Lintilla Beginners Tutorial
