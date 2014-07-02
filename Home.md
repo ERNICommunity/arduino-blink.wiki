@@ -1,5 +1,8 @@
 Welcome to the arduino-blink wiki!
 
+Proceed to the next step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
+***
+
 # Introduction
 ## Scope
 This Wiki is a tutorial and this will help you as an attendee of the ERNI Community Hack Session events to be able to get working on the Lintilla.Embedded project. 
@@ -50,5 +53,6 @@ This line has to have the following format: ssh-rsa <base64-content> you@somehos
 
 
 ***
+Got to [Top](https://github.com/ERNICommunity/arduino-blink/wiki) of this page.
 
 Proceed to the next step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
