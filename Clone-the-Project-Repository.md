@@ -32,7 +32,7 @@ In this folder, use the following command...
 
 `git clone --recursive git@github.com:<your-account-name>/arduino-blink.git C:\git\arduino-projects\arduino-blink`
 
-or TortoiseGit to clone:
+... or use TortoiseGit to clone:
 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/05_arduino-blink-clone_from_github_own_account_with_TortoiseGit.png)
 
@@ -47,8 +47,8 @@ After cloning, run the following batch:
 
 This downloads and installs all needed tools to build this and work on this project using Eclipse CDT together with the Eclipse Arduino Plugin, unless the tools are already installed at the following locations:
 
-    Arduino IDE Version 1.5.2: C:\git\arduino-projects\Tools\arduino_revs\arduino-1.5.2
-    Eclipse Arduino Workbench Version 2014-07-01_13-49-13: C:\git\arduino-projects\Tools\eclipseArduino_revs\win64.2014-07-01_13-49-13\eclipseArduino
+* Arduino IDE Version 1.5.2: `C:\git\arduino-projects\Tools\arduino_revs\arduino-1.5.2`
+* Eclipse Arduino Workbench Version 2014-07-01_13-49-13: `C:\git\arduino-projects\Tools\eclipseArduino_revs\win64.2014-07-01_13-49-13\eclipseArduino`
 
 Don’t get discouraged by an error message popping up potentially, just click OK and ignore it. This is not sorted out yet, but hopefully will be fixed soon.
 
