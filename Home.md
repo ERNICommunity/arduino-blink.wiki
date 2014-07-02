@@ -15,16 +15,6 @@ While following this tutorial, you will create a blinking LED application on the
 
 ## Prerequisites
 
-### Github account
-Create an account on https://github.com
-* install your public ssh key into this account
-* send an e-mail to [dieter.niklaus@erni.ch](mailto:dieter.niklaus@erni.ch?subject="Lintilla Github Account") with your github.com user name
-* you receive a confirmation as soon as the user name has been added to the lintilla.embedded contributors list
-
-Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
-
-This line has to have the following format: ssh-rsa <base64-content> you@somehost
-
 ### Java Runtime
 You have to have installed Java JRE 1.7 in order to get the Eclipse workbench (Luna) running.
 
@@ -47,3 +37,13 @@ Follow these steps to install it:
    3. Change the pre-selected PATH environment setting to _Run Git from the Windows Command Prompt_
    4. Change the pre-selected SSH executable setting to _Use (Tortoise)Plink_ and browse to the program here: `C:\Program Files\TortoiseGit\bin\TortoisePlink.exe`
    5. Keep the pre-selected line ending conversion setting _Checkout Windows-style, commit Unix-style line endings_
+
+### Github account
+Create an account on https://github.com
+* install your public ssh key into this account
+* send an e-mail to [dieter.niklaus@erni.ch](mailto:dieter.niklaus@erni.ch?subject="Lintilla Github Account") with your github.com user name
+* you receive a confirmation as soon as the user name has been added to the lintilla.embedded contributors list
+
+Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
+
+This line has to have the following format: ssh-rsa <base64-content> you@somehost
