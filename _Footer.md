@@ -1,1 +1,1 @@
-Lintilla Beginners Tutorial
+Lintilla.Embedded - Beginners Tutorial
