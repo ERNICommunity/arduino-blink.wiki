@@ -47,3 +47,8 @@ Create an account on https://github.com
 Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
 
 This line has to have the following format: ssh-rsa <base64-content> you@somehost
+
+
+***
+
+Proceed to the next step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
