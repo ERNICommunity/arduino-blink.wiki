@@ -7,7 +7,7 @@ Click on the Fork button to create your own clone:
 
 Select your own account in the pop-up window:
 
-![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/02_arduino-blink_clone_from_github_arduino-blink_template-select_target_account.png
+![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/02_clone_arduino-blink_template-select_target_account.png)
 
 # Clone your Project Repository to your Disk
 
