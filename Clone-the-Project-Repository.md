@@ -43,7 +43,7 @@ In the URL field paste the copied URL (`git@github.com:<your-account-name>/ardui
 # Workspace Preparations
 After cloning, run the following batch:
 
-`C:\git\arduino-projects\arduino-menusystem-test\prepare-workspace.bat`
+`C:\git\arduino-projects\arduino-blink\prepare-workspace.bat`
 
 This downloads and installs all needed tools to build this and work on this project using Eclipse CDT together with the Eclipse Arduino Plugin, unless the tools are already installed at the following locations:
 
@@ -54,4 +54,4 @@ Don’t get discouraged by an error message popping up potentially, just click O
 
 Run the Eclipse Arduino Workbench with this batch:
 
-`C:\git\arduino-projects\arduino-menusystem-test\eclipseArduino.bat`
+`C:\git\arduino-projects\arduino-blink\eclipseArduino.bat`
