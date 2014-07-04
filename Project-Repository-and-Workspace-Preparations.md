@@ -1,4 +1,4 @@
-Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki)
+Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Proceed to the next step: [Application Design](https://github.com/ERNICommunity/arduino-blink/wiki/Application-Design)
 ***
 
 # Create your own Clone of the Example in Github
@@ -65,4 +65,4 @@ Run the Eclipse Arduino Workbench with this batch:
 
 
 ***
-Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations) - Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki)
+Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations) - Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Proceed to the next step: [Application Design](https://github.com/ERNICommunity/arduino-blink/wiki/Application-Design)
