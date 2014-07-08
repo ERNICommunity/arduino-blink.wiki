@@ -4,44 +4,27 @@ With the just cloned skeletton project you get an empty Sketch with the typical 
 
 ![blink-skel-app](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-skel-app.png)
 
-You have to add some functionality to the Blink Sketch now.
+You will add some functionality to the Blink Sketch now.
 The following class diagram depicts the application design:
 
 ![blink-skel-app](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-app.png)
 
-You have to add some functionality to the Blink Sketch now.
-The following class diagram depicts the application design:
-
-The following steps describe the work to be done, details about how to proceed you will find in the next subchapter Implement the Sketch.
-
-* add the Event Processing function toggleLed() as seen in the previous example (Hands-on: Blink based on Arduino IDE examples)
-* declare a blinkTimer instance variable (optional, this might be kept anonymous for the sketch; on creation of a Timer object, this will automatically attach itself to the TimerContext's list of Timer objects)
-* define the interval time BLINK_TIME_MILLIS
-* define and implement a BlinkTimerAdapter implementing the TimerAdapter interface
-  * let the timeExpired() method call the toggleLed() function
-* in the setup() function:
-  * set the LED_BUILTIN pin (Arduino pin 13) to be an OUTPUT
-  * instantiate a Timer object, inject an anonymous BlinkTimerAdapter object
-* in the loop() function:
-  * trigger the handleTick() method of the TimerContext
-
 # Implement the Sketch
 In the Eclipse IDE open the file arduino_blink.cpp, this is our Blink Sketch where we add our code.
-* let's start with including the Timer library dependencies, add the following three lines just after the existing #include line.
+* let's start with including the Timer library, add the following line just after the existing #include line.
 
         #include "Timer.h"
-        #include "TimerAdapter.h"
-        #include "TimerContext.h"
 
-* copy the Event Processing function:
+* copy the Event Processing function into the Sketch right after the include lines:
 
         void toggleLed(int ledPin)
         {
           bool isLedOn = digitalRead(ledPin);
           digitalWrite(ledPin, !isLedOn);
         }
+  This function reads the LED pin's state and writes the inverse state back.
 
-* declare a blinkTimer instance variable (optional):
+* declare a blinkTimer instance variable:
 
         Timer* blinkTimer;
 
@@ -61,7 +44,7 @@ In the Eclipse IDE open the file arduino_blink.cpp, this is our Blink Sketch whe
         };
 
 * in the setup() function (this gets called once after startup):
-  * configure the Led pin as output (LED_BUILTIN is an Arduino built-in constant)
+  * configure the Led pin as output (LED_BUILTIN is an Arduino constant, for most Arduino board types this is set to 13)
   * instantiate a Timer object, inject an anonymous BlinkTimerAdapter object, make the Timer recurring and set the interval
 
           void setup()
