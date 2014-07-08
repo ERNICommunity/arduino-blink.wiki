@@ -64,6 +64,9 @@ In the Eclipse IDE open the file arduino_blink.cpp, this is our Blink Sketch whe
 Please find the example Sketch source implementation here: 
 [example/src/arduino_blink.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example/src/arduino_blink.cpp)
 
+The following sequence diagram shows the principle of how the application works:
+![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-app-time-seq.png)
+
 # Make the Timer Interval controllable 
 The Blink with Timer example shall be enhanced.
 The interval of the timer shall be controlled by certain characters received on the serial interface via a new BlinkTimerControl class:
