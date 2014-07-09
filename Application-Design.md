@@ -69,11 +69,11 @@ Please find the example Sketch source implementation here:
 The following sequence diagram shows the principle of how the application works:
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-app-time-seq.png)
 
-In the `setup()` the `BlinkTimerAdapter` and the `blinkTimer` are created, and the `BlinkTimerAdapter` object gets injected into the `blinkTimer` object. On creation of the `Timer` this gets an instance of the TimerContext singleton and attaches itself to it.
+In the `setup()` the `BlinkTimerAdapter` and the `blinkTimer` are created, and the `BlinkTimerAdapter` object gets injected into the `blinkTimer` object. On creation of the `Timer` this fetches an instance of the `TimerContext` singleton and attaches itself to it.
 
-The first time the `loop()` function runs after `setup()` is finished, the `yield()` function implemented by the `Timer` library runs and the `TimerContext` instance is fetchted in order to run `handleTick()` on it. This calls tick() on the first attached `Timer` object in the list of `TimerContext`. With this the `blinkTimer` object's time expiration event will be evaluated. This time the event is not yet due, so nothing happens. The linked list of timers has no more elements, so the `handleTick()` method terminates and the control is given back to the `loop()`function.
+The first time the `loop()` function runs after `setup()` is finished, the `yield()` function implemented by the `Timer` library runs and the `TimerContext` instance is fetchted in order to run `handleTick()` on it. This calls tick() on the first attached `Timer` object in the list of `TimerContext`. With this the `blinkTimer` object's time expiration event will be evaluated. This time the event is not yet due, so nothing happens. The linked list of timers has no more elements, so the `handleTick()` method terminates and the control is given back to the `loop()` function.
 
-The second time the `loop()` function runs, the expiry time has been reached and the `blinkTimer` calls out the adapter's `timeExpired()` method which finally toggle the LED.
+The second time the `loop()` function runs, the expiry time has been reached and the `blinkTimer` calls out the adapter's `timeExpired()` method which finally toggles the LED.
 
 
 So all in all _making a fuss of toggling a dull LED!?_ you might say. Well, this is an embedded _Hello World_ program (these all just blink a LED), being a simple example to demonstrate the concept with the Timer library, which will help you to build much more complex applications with different timed and other events from outside the system, triggering multiple processes running in parallel.
