@@ -1,6 +1,6 @@
 Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Go back to the previous step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
 ***
-With the just cloned skeletton project you get an empty Sketch with the typical Arduino stub functions setup() and loop() and the Timer library component ready to use:
+With the just cloned skeletton project you get an empty Sketch with the typical Arduino stub functions `setup()` and `loop()` and the `Timer` library component ready to use:
 
 ![blink-skel-app](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-skel-app.png)
 
@@ -10,8 +10,8 @@ The following class diagram depicts the application design:
 ![blink-skel-app](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-app.png)
 
 # Implement the Sketch
-In the Eclipse IDE open the file arduino_blink.cpp, this is our Blink Sketch where we add our code.
-* let's start with including the Timer library, add the following line just after the existing #include line.
+In the Eclipse IDE open the file `arduino_blink.cpp`, this is our _Blink Sketch_ where we add our code.
+* let's start with including the `Timer` library, add the following line just after the existing `#include` line.
 
         #include "Timer.h"
 
@@ -22,9 +22,9 @@ In the Eclipse IDE open the file arduino_blink.cpp, this is our Blink Sketch whe
           bool isLedOn = digitalRead(ledPin);
           digitalWrite(ledPin, !isLedOn);
         }
-  This function reads the LED pin's state and writes the inverse state back.
+  This function reads the LED pin's state using the Arduino's built in `digitalRead()` and writes the inverse state back with the Arduino's function `digitalWrite()`.
 
-* declare a blinkTimer instance variable:
+* declare a `blinkTimer` instance variable:
 
         Timer* blinkTimer;
 
@@ -43,9 +43,9 @@ In the Eclipse IDE open the file arduino_blink.cpp, this is our Blink Sketch whe
           }
         };
 
-* in the setup() function (this gets called once after startup):
-  * configure the Led pin as output (LED_BUILTIN is an Arduino constant, for most Arduino board types this is set to 13)
-  * instantiate a Timer object, inject an anonymous BlinkTimerAdapter object, make the Timer recurring and set the interval
+* in the `setup()` function (this gets called once after startup):
+  * configure the LED pin as output (`LED_BUILTIN` is an Arduino constant, for most Arduino board types this is set to 13)
+  * instantiate a `Timer` object, inject an anonymous `BlinkTimerAdapter` object, make the `Timer` recurring and set the interval
 
           void setup()
           {
@@ -53,7 +53,7 @@ In the Eclipse IDE open the file arduino_blink.cpp, this is our Blink Sketch whe
             blinkTimer = new Timer(new BlinkTimerAdapter(), Timer:: IS_RECURRING, BLINK_TIME_MILLIS);
           }
 
-* in the loop function (this gets repeatedly called forever right after `setup()` has finished):
+* in the `loop()` function (this gets repeatedly called forever right after `setup()` has finished):
   * trigger the scheduler by calling the `yield()` function:
 
           void loop()
@@ -62,7 +62,7 @@ In the Eclipse IDE open the file arduino_blink.cpp, this is our Blink Sketch whe
           }
 
 Please find the example Sketch source implementation here: 
-[example/src/arduino_blink.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example/src/arduino_blink.cpp)
+[https://github.com/ERNICommunity/arduino-blink/blob/example/src/arduino_blink.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example/src/arduino_blink.cpp)
 
 ## Discussion
 
@@ -85,10 +85,10 @@ And: with this Timer library you are even able to use the Arduino's built-in `de
 
 # Make the Timer Interval controllable 
 
-In order to demonstrate how you can get two processes wok in paralell, the _Blink with Timer_ example shall be enhanced.
+In order to demonstrate how you can get two processes work in paralell, the _Blink with Timer_ example shall be enhanced.
 The interval of the timer shall be made controllable by certain characters received on the serial interface via a new `BlinkTimerControl` class:
 
-* beside the toggleLed() action, the time expired event also triggers the timer interval control process
+* beside the `toggleLed()` action, the time expired event also triggers the timer interval control process
 * after each timer expired event, the timer shall be restarted with the new interval, if changed
 * the interval can be altered by certain received characters on the serial interface:
   * on an 'i', the timer interval shall be incremented
@@ -96,32 +96,33 @@ The interval of the timer shall be made controllable by certain characters recei
 
 ![blink-skel-app](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-app-time-ctrl.png)
 
-Copy the class files BlinkTimerControl.{h|cpp} from here:
-* [example2/src/BlinkTimerControl.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example2/src/BlinkTimerControl.cpp)
-* [example2/src/BlinkTimerControl.h](https://github.com/ERNICommunity/arduino-blink/blob/example2/src/BlinkTimerControl.h)
+Copy the class files `BlinkTimerControl.{h|cpp}` from here:
+* [https://github.com/ERNICommunity/arduino-blink/blob/example2/src/BlinkTimerControl.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example2/src/BlinkTimerControl.cpp)
+* [https://github.com/ERNICommunity/arduino-blink/blob/example2/src/BlinkTimerControl.h](https://github.com/ERNICommunity/arduino-blink/blob/example2/src/BlinkTimerControl.h)
 
 .. into the folder `C:\git\arduino-projects\arduino-blink\src`
 
-In the Eclipse IDE select the arduino_blink project and press <F5>. This will refresh the source file list in the project tree and the new class will appear.
+In the Eclipse IDE select the `arduino_blink` project and press <F5>. This will refresh the source file list in the project tree and the new class will appear.
 
 In the _Blink_ Sketch file `arduino_blink.cpp`, add the following code fragments:
-* start adding the BlinkTimerControl dependency inclusion:
+* start with adding the `BlinkTimerControl` dependency inclusion:
 
         #include "BlinkTimerControl.h"
 
-* go ahead with adding the global variable definition for the BlinkTimerControl object instance:
+* go ahead with adding the global variable definition for the `BlinkTimerControl` object instance:
 
         // global variable definition
         BlinkTimerControl* blinkTimerControl = 0;
+  The `blinkTimerControl` variable gets initialized with a NULL pointer 
 
-* within the existing BlinkTimerAdapter timeExpired() method, add the following call out after the one for toggleLed():
+* within the existing `BlinkTimerAdapter` `timeExpired()` method, add the following call out after the one for `toggleLed()`:
 
         if (0 != blinkTimerControl)
         {
           blinkTimerControl->timeExpired();
         }
 
-* insert the new function serialEvent():
+* insert the new function `serialEvent()`:
 
         /*
           SerialEvent occurs whenever a new data comes in the
@@ -135,18 +136,21 @@ In the _Blink_ Sketch file `arduino_blink.cpp`, add the following code fragments
           {
             // get the new byte:
             char inChar = ( char)Serial.read();
-            if ('d' == inChar)
+            if (0 != blinkTimerControl)
             {
-              blinkTimerControl->decrementBlinkTime();
-            }
-            else if ('i' == inChar)
-            {
-              blinkTimerControl->incrementBlinkTime();
+              if ('d' == inChar)
+              {
+                blinkTimerControl->decrementBlinkTime();
+              }
+              else if ('i' == inChar)
+              {
+                blinkTimerControl->incrementBlinkTime();
+              }
             }
           }
         }
 
-* replace the existing setup() function implementation by the following one:
+* replace the existing `setup()` function implementation by the following one:
 
         void setup()
         {
@@ -157,7 +161,7 @@ In the _Blink_ Sketch file `arduino_blink.cpp`, add the following code fragments
           //blinkTimer = new Timer(new BlinkTimerAdapter(), Timer::IS_RECURRING, BLINK_TIME_MILLIS);
         }
 
-Please find the example code with the controllable Timer: [example2/src/arduino_blink.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example2/src/arduino_blink.cpp)
+Please find the example code with the controllable Timer: [https://github.com/ERNICommunity/arduino-blink/blob/example2/src/arduino_blink.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example2/src/arduino_blink.cpp)
 
 ***
 Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Application-Design) - Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Go back to the previous step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
