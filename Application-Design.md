@@ -113,7 +113,6 @@ In the _Blink_ Sketch file `arduino_blink.cpp`, add the following code fragments
 
         // global variable definition
         BlinkTimerControl* blinkTimerControl = 0;
-  The `blinkTimerControl` variable gets initialized with a NULL pointer 
 
 * within the existing `BlinkTimerAdapter` `timeExpired()` method, add the following call out after the one for `toggleLed()`:
 
