@@ -45,7 +45,7 @@ In the Eclipse IDE open the file `arduino_blink.cpp`, this is our _Blink Sketch_
 
 * in the `setup()` function (this gets called once after startup):
   * configure the LED pin as output (`LED_BUILTIN` is an Arduino constant, for most Arduino board types this is set to 13)
-  * instantiate a `Timer` object, inject an anonymous `BlinkTimerAdapter` object, make the `Timer` recurring and set the interval
+  * instantiate a `Timer` object, inject a `BlinkTimerAdapter` object, make the `Timer` recurring and set the interval
 
           void setup()
           {
