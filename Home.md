@@ -49,7 +49,7 @@ Create an account on https://github.com
 
 Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
 
-This line has to have the following format: ssh-rsa <base64-content> you@somehost
+This line has to have the following format: ssh-rsa _base64-content_ you@somehost
 
 
 ***
