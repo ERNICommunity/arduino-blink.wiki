@@ -80,15 +80,15 @@ So all in all _making a fuss of toggling a dull LED!?_ you might say. Well, this
 
 Imagine the case where you will have more recurring events, all with different intervals triggering several processes. With the Timer library you can abstract all the time evaluations and the organisation of the several different timers. You just have to focus on your processing code and you can create loosely coupled components.
 
-And: with this Timer library you are even able to use the Arduino's built-in `delay()` function. While the caller gets kept busy waiting, the `yield()` function will be steadily called and the timers get evaluated in the meanwhile.
+And: with this Timer library you are even able to use the Arduino's built-in `delay()` function. While the caller gets kept busy waiting, the `yield()` function will be steadily called (as it is implemented by the Arduino environment) and the timers get evaluated in the meanwhile.
 
 
 # Make the Timer Interval controllable 
 
 In order to demonstrate how you can get two processes work in paralell, the _Blink with Timer_ example shall be enhanced.
-The interval of the timer shall be made controllable by certain characters received on the serial interface via a new `BlinkTimerControl` class:
+The interval of the timer shall be made controllable by certain characters received on the serial interface with the help from a new `BlinkTimerControl` class:
 
-* beside the `toggleLed()` action, the time expired event also triggers the timer interval control process
+* beside the `toggleLed()` action, the time expired event also triggers the blink timer interval control process
 * after each timer expired event, the timer shall be restarted with the new interval, if changed
 * the interval can be altered by certain received characters on the serial interface:
   * on an 'i', the timer interval shall be incremented
@@ -102,7 +102,7 @@ Copy the class files `BlinkTimerControl.{h|cpp}` from here:
 
 .. into the folder `C:\git\arduino-projects\arduino-blink\src`
 
-In the Eclipse IDE select the `arduino_blink` project and press <F5>. This will refresh the source file list in the project tree and the new class will appear.
+In the Eclipse IDE select the `arduino_blink` project and press _F5_. This will refresh the source file list in the project tree and the new class will appear.
 
 In the _Blink_ Sketch file `arduino_blink.cpp`, add the following code fragments:
 * start with adding the `BlinkTimerControl` dependency inclusion:
@@ -124,7 +124,7 @@ In the _Blink_ Sketch file `arduino_blink.cpp`, add the following code fragments
 * insert the new function `serialEvent()`:
 
         /*
-          SerialEvent occurs whenever a new data comes in the
+          SerialEvent occurs whenever new data comes in from the
           hardware serial RX. This routine is run between each
           time loop() runs, so using delay inside loop can delay
           response. Multiple bytes of data may be available.
