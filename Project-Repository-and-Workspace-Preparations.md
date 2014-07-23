@@ -65,5 +65,7 @@ Run the Eclipse Arduino Workbench with this batch:
 
 In the Eclipse Arduino Workbench select the arduino_blink entry in the Project Explorer (on the left-hand side) and press the Verify button, this compiles the project (ignore the errors that might be present at the beginning, they will disappear). 
 
+![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/select_proj_and_press_verify.png)
+
 ***
 Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations) - Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Proceed to the next step: [Application Design](https://github.com/ERNICommunity/arduino-blink/wiki/Application-Design)
