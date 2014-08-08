@@ -1,4 +1,4 @@
-Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Proceed to the next step: [Application Design](https://github.com/ERNICommunity/arduino-blink/wiki/Application-Design)
+Go back [Prerequisites](https://github.com/ERNICommunity/arduino-blink/wiki/Prerequisites) - Proceed to the next step: [Application Design](https://github.com/ERNICommunity/arduino-blink/wiki/Application-Design)
 ***
 
 # Create your own Clone of the Example in Github
