@@ -1,6 +1,6 @@
 Welcome to the arduino-blink wiki!
 
-Proceed to the next step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
+Proceed to the next step: [Prerequisites](https://github.com/ERNICommunity/arduino-blink/wiki/Prerequisites)
 ***
 
 # Introduction
