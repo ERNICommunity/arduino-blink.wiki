@@ -1,8 +1,6 @@
 Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Proceed to the next step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
 ***
 
-## Prerequisites
-
 ### Java Runtime
 You have to have installed Java JRE 1.7 in order to get the Eclipse workbench (Luna) running.
 
