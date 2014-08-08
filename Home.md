@@ -14,7 +14,7 @@ You will learn how to
 * get in touch with embedded C++ programming
 
 ## Purpose
-While following this tutorial, you will create a blinking LED application on the Arduino using the Timer library component. Later on, you will make the blink interval controllable over the serial interface. This tutorial shall demonstrate the event driven approach in an embedded application and you will learn, how to create reactive systems doing several things in parallel using the _ERNI Community Arduino Timer_ [library](https://code.google.com/p/arduino-utils-timer/).
+While following this tutorial, you will create a blinking LED application on the Arduino using the Timer library component. Later on, you will make the blink interval controllable over the serial interface. This tutorial shall demonstrate the event driven approach in an embedded application and you will learn, how to create reactive systems doing several things in parallel using the _ERNI Community Arduino Timer_ [library](https://github.com/dniklaus/arduino-utils-timer).
 
 ## Prerequisites
 
@@ -44,13 +44,13 @@ Follow these steps to install it:
 ### SSH Key Generation
 In order to get access to the git repositories, any user has to have a SSH-RSA key pair. The public key has to be installed on the git server, the private key must be safely kept on any local host where the git repositories have to be accessed from. The private key can only be used with a secret passphrase, which only the owner will now. The SSH key pair can be used for all SSH based services where key based authentication is supported and/or required, so you only have to generate a key pair once.
 
-The SSH key pair can be generated for instance by PuTTYgen.
+Follow GitHub guide to [generating SSH keys](https://help.github.com/articles/generating-ssh-keys) or troubleshoot [common SSH Problems](https://help.github.com/ssh-issues/).
+
+Alternatively, the SSH key pair can also be generated for instance by PuTTYgen.
 
 This tool can be downloded from: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
 
 This tool doesn't need an extra installation, just run the exe.
-
-
 
 Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
 
