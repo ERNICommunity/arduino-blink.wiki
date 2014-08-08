@@ -41,15 +41,27 @@ Follow these steps to install it:
    4. Change the pre-selected SSH executable setting to _Use (Tortoise)Plink_ and browse to the program here: `C:\Program Files\TortoiseGit\bin\TortoisePlink.exe`
    5. Keep the pre-selected line ending conversion setting _Checkout Windows-style, commit Unix-style line endings_
 
+### SSH Key Generation
+In order to get access to the git repositories, any user has to have a SSH-RSA key pair. The public key has to be installed on the git server, the private key must be safely kept on any local host where the git repositories have to be accessed from. The private key can only be used with a secret passphrase, which only the owner will now. The SSH key pair can be used for all SSH based services where key based authentication is supported and/or required, so you only have to generate a key pair once.
+
+The SSH key pair can be generated for instance by PuTTYgen.
+
+This tool can be downloded from: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
+
+This tool doesn't need an extra installation, just run the exe.
+
+
+
+Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
+
+This line has to have the following format: ssh-rsa _base64-content_ you@somehost
+
 ### Github account
 Create an account on https://github.com
 * install your public ssh key into this account
 * send an e-mail to [dieter.niklaus@erni.ch](mailto:dieter.niklaus@erni.ch?subject="Lintilla Github Account") with your github.com user name
 * you receive a confirmation as soon as the user name has been added to the lintilla.embedded contributors list
 
-Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
-
-This line has to have the following format: ssh-rsa _base64-content_ you@somehost
 
 
 ***
