@@ -30,11 +30,7 @@ In order to get access to the git repositories, any user has to have a SSH-RSA k
 
 Follow GitHub guide to [generating SSH keys](https://help.github.com/articles/generating-ssh-keys) or troubleshoot [common SSH Problems](https://help.github.com/ssh-issues/).
 
-Alternatively, the SSH key pair can also be generated for instance by PuTTYgen.
-
-This tool can be downloded from: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
-
-This tool doesn't need an extra installation, just run the exe.
+Alternatively, the SSH key pair can also be generated for instance by PuTTYgen. [Install the whole putty suite](http://the.earth.li/~sgtatham/putty/latest/x86/putty-0.63-installer.exe) 
 
 Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
 
