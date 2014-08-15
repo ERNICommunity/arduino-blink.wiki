@@ -33,8 +33,7 @@ Follow GitHub guide to [generating SSH keys](https://help.github.com/articles/ge
 Alternatively, the SSH key pair can also be generated for instance by PuTTYgen. [Install the whole putty suite](http://the.earth.li/~sgtatham/putty/latest/x86/putty-0.63-installer.exe) and then run the PuTTYgen program.
 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/Start-PuTTYgen.png)
-
-
+![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/PuTTYgen.png)
 
 Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
 
