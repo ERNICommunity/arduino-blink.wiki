@@ -51,6 +51,6 @@ Create an account on https://github.com
 
 
 ***
-Got to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Prerequisites) of this page.
+Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Prerequisites) of this page.
 
 Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Proceed to the next step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
