@@ -40,7 +40,7 @@ Click on _Generate_ button and randomly move the mouse around, the wilder the fa
 Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/PuTTYgen-PublicKey.png)
 
-This line has to have the following format: ssh-rsa _base64-content_ you@somehost
+This line has to have the following format: ssh-rsa _base64-content_ _key-comment_
 
 ### Github account
 Create an account on https://github.com
