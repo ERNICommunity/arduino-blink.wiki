@@ -17,7 +17,7 @@ Follow these steps to install it:
    3. Keep the install location C:\Program Files\TortoiseGit
 
 
-2. Download and run the Git command line environment installer (as Administrator) to be found here: [Git-1.9.0-preview20140217.exe](http://msysgit.googlecode.com/files/Git-1.9.0-preview20140217.exe)
+2. Download and run the Git command line environment installer (as Administrator) to be found here: Git-1.9.0-preview20140217.exe [http://msysgit.googlecode.com/files/Git-1.9.0-preview20140217.exe](http://msysgit.googlecode.com/files/Git-1.9.0-preview20140217.exe)
 
    1. Keep the pre-selected target path `C:\Program Files\Git` (or on 64bit system: `C:\Program Files (x86)\Git`)
    2. Change the pre-selected component _Windows Explorer integration_ to _Advanced context menu (git-cheetah plugin)_
