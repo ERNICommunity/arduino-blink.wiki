@@ -3,6 +3,7 @@ Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Proceed to
 
 ### Java Runtime
 You have to have installed Java JRE 1.7 in order to get the Eclipse workbench (Luna) running.
+Look here for downloads: http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html#jre-7u65-oth-JPR
 
 ### Git revision control system
 In order to coordinate collaboration and source code versioning we will use Git as the revision control system. For this, we have to install a Git client. Let's choose TortoiseGit. 
