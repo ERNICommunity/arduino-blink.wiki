@@ -27,42 +27,42 @@ In the Eclipse IDE open the file `arduino_blink.cpp`, this is our _Blink Sketch_
   This function reads the LED pin's state using the Arduino's built in `digitalRead()` and writes the inverse state back with the Arduino's function `digitalWrite()`.
 
 * declare a `blinkTimer` instance variable:
-
-        Timer* blinkTimer;
-
+  ```C++
+  Timer* blinkTimer;
+  ```
 * define the interval time
-
-        const unsigned int BLINK_TIME_MILLIS = 500;
-
+  ```C++
+  const unsigned int BLINK_TIME_MILLIS = 500;
+  ```
 * define and implement the Timer Event callback adapter, calling the Event Processing function:
-
-        class BlinkTimerAdapter : public TimerAdapter
-        {
-        public:
-          void timeExpired()
-          {
-            toggleLed(LED_BUILTIN);
-          }
-        };
-
+  ```C++
+  class BlinkTimerAdapter : public TimerAdapter
+  {
+  public:
+    void timeExpired()
+    {
+      toggleLed(LED_BUILTIN);
+    }
+  };
+  ```
 * in the `setup()` function (this gets called once after startup):
   * configure the LED pin as output (`LED_BUILTIN` is an Arduino constant, for most Arduino board types this is set to 13)
   * instantiate a `Timer` object, inject a `BlinkTimerAdapter` object, make the `Timer` recurring and set the interval
-
-          void setup()
-          {
-            pinMode(LED_BUILTIN, OUTPUT);
-            blinkTimer = new Timer(new BlinkTimerAdapter(), Timer:: IS_RECURRING, BLINK_TIME_MILLIS);
-          }
-
+    ```C++
+    void setup()
+    {
+      pinMode(LED_BUILTIN, OUTPUT);
+      blinkTimer = new Timer(new BlinkTimerAdapter(), Timer:: IS_RECURRING, BLINK_TIME_MILLIS);
+    }
+    ```
 * in the `loop()` function (this gets repeatedly called forever right after `setup()` has finished):
   * trigger the scheduler by calling the `yield()` function:
-
-          void loop()
-          {
-            yield();
-          }
-
+    ```C++
+    void loop()
+    {
+      yield();
+    }
+    ```
 Please find the example Sketch source implementation here: 
 [https://github.com/ERNICommunity/arduino-blink/blob/example/src/arduino_blink.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example/src/arduino_blink.cpp)
 
@@ -108,60 +108,60 @@ In the Eclipse IDE select the `arduino_blink` project and press _F5_. This will 
 
 In the _Blink_ Sketch file `arduino_blink.cpp`, add the following code fragments:
 * start with adding the `BlinkTimerControl` dependency inclusion:
-
-        #include "BlinkTimerControl.h"
-
+  ```C++
+  #include "BlinkTimerControl.h"
+  ```
 * go ahead with adding the global variable definition for the `BlinkTimerControl` object instance:
-
-        // global variable definition
-        BlinkTimerControl* blinkTimerControl = 0;
-
+  ```C++
+  // global variable definition
+  BlinkTimerControl* blinkTimerControl = 0;
+  ```
 * within the existing `BlinkTimerAdapter` `timeExpired()` method, add the following call out after the one for `toggleLed()`:
-
-        if (0 != blinkTimerControl)
-        {
-          blinkTimerControl->timeExpired();
-        }
-
+  ```C++
+  if (0 != blinkTimerControl)
+  {
+    blinkTimerControl->timeExpired();
+  }
+  ```
 * insert the new function `serialEvent()`:
-
-        /*
-          SerialEvent occurs whenever new data comes in from the
-          hardware serial RX. This routine is run between each
-          time loop() runs, so using delay inside loop can delay
-          response. Multiple bytes of data may be available.
-         */
-        void serialEvent()
+  ```C++
+  /*
+    SerialEvent occurs whenever new data comes in from the
+    hardware serial RX. This routine is run between each
+    time loop() runs, so using delay inside loop can delay
+    response. Multiple bytes of data may be available.
+  */
+  void serialEvent()
+  {
+    while (Serial.available())
+    {
+      // get the new byte:
+      char inChar = ( char)Serial.read();
+      if (0 != blinkTimerControl)
+      {
+        if ('d' == inChar)
         {
-          while (Serial.available())
-          {
-            // get the new byte:
-            char inChar = ( char)Serial.read();
-            if (0 != blinkTimerControl)
-            {
-              if ('d' == inChar)
-              {
-                blinkTimerControl->decrementBlinkTime();
-              }
-              else if ('i' == inChar)
-              {
-                blinkTimerControl->incrementBlinkTime();
-              }
-            }
-          }
+          blinkTimerControl->decrementBlinkTime();
         }
-
+        else if ('i' == inChar)
+        {
+          blinkTimerControl->incrementBlinkTime();
+        }
+      }
+    }
+  }
+  ```
 * replace the existing `setup()` function implementation by the following one:
-
-        void setup()
-        {
-          pinMode(LED_BUILTIN, OUTPUT);
-          Serial.begin(115200);
-          BlinkTimerAdapter* blinkTimerAdapter = new BlinkTimerAdapter ();
-          blinkTimerControl = new BlinkTimerControl(blinkTimerAdapter, BLINK_TIME_MILLIS);
-          //blinkTimer = new Timer(new BlinkTimerAdapter(), Timer::IS_RECURRING, BLINK_TIME_MILLIS);
-        }
-
+  ```C++
+  void setup()
+  {
+    pinMode(LED_BUILTIN, OUTPUT);
+    Serial.begin(115200);
+    BlinkTimerAdapter* blinkTimerAdapter = new BlinkTimerAdapter ();
+    blinkTimerControl = new BlinkTimerControl(blinkTimerAdapter, BLINK_TIME_MILLIS);
+    //blinkTimer = new Timer(new BlinkTimerAdapter(), Timer::IS_RECURRING, BLINK_TIME_MILLIS);
+  }
+  ```
 Please find the example code with the controllable Timer: [https://github.com/ERNICommunity/arduino-blink/blob/example2/src/arduino_blink.cpp](https://github.com/ERNICommunity/arduino-blink/blob/example2/src/arduino_blink.cpp)
 
 ***
