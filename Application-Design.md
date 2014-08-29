@@ -12,8 +12,9 @@ The following class diagram depicts the application design:
 # Implement the Sketch
 In the Eclipse IDE open the file `arduino_blink.cpp`, this is our _Blink Sketch_ where we add our code.
 * let's start with including the `Timer` library, add the following line just after the existing `#include` line.
-
-        #include "Timer.h"
+```C++
+#include "Timer.h"
+```
 
 * copy the Event Processing function into the Sketch right after the include lines:
 
