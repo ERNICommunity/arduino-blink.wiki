@@ -17,12 +17,12 @@ In the Eclipse IDE open the file `arduino_blink.cpp`, this is our _Blink Sketch_
   ```
 
 * copy the Event Processing function into the Sketch right after the include lines:
-
-        void toggleLed(int ledPin)
-        {
-          bool isLedOn = digitalRead(ledPin);
-          digitalWrite(ledPin, !isLedOn);
-        }
+  ```C++
+  void toggleLed(int ledPin)
+  {
+    bool isLedOn = digitalRead(ledPin);
+    digitalWrite(ledPin, !isLedOn);
+  }```
   This function reads the LED pin's state using the Arduino's built in `digitalRead()` and writes the inverse state back with the Arduino's function `digitalWrite()`.
 
 * declare a `blinkTimer` instance variable:
