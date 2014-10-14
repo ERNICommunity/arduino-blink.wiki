@@ -26,9 +26,9 @@ In the Eclipse IDE open the file `arduino_blink.cpp`, this is our _Blink Sketch_
   ```
   This function reads the LED pin's state using the Arduino's built in `digitalRead()` and writes the inverse state back with the Arduino's function `digitalWrite()`.
 
-* declare a `blinkTimer` instance variable:
+* declare a `blinkTimer` instance variable and initialize it to zero (NULL pointer):
   ```C++
-  Timer* blinkTimer;
+  Timer* blinkTimer = 0;
   ```
 
 * define the interval time
