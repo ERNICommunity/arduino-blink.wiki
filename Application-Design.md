@@ -1,6 +1,6 @@
 Go back [Home](https://github.com/ERNICommunity/arduino-blink/wiki) - Go back to the previous step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations)
 ***
-With the just cloned skeletton project you get an empty Sketch with the typical Arduino stub functions `setup()` and `loop()`. Additionally the `Timer` library component is made ready to be used:
+With the just cloned skeleton project you get an empty Sketch with the typical Arduino stub functions `setup()` and `loop()`. Additionally the `Timer` library component is made ready to be used:
 
 ![blink-skel-app](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-skel-app.png)
 
