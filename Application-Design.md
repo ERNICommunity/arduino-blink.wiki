@@ -4,7 +4,7 @@ With the just cloned skeleton project you get an empty Sketch with the typical A
 
 ![blink-skel-app](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-skel-app.png)
 
-You will add some functionality to the Blink Sketch now.
+You will add some functionality to the Blink Sketch now in order to create a blinking LED application.
 The following class diagram depicts the application design:
 
 ![blink-skel-app](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/blink-app.png)
