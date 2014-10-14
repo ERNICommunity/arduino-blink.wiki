@@ -19,4 +19,4 @@ While following this tutorial, you will create a blinking LED application on the
 ***
 Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki) of this page.
 
-Proceed to the next step: [Project Repository and Workspace Preparations](https://github.com/ERNICommunity/arduino-blink/wiki/Prerequisites)
+Proceed to the next step: [Prerequisites](Prerequisites)
