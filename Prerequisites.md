@@ -20,13 +20,13 @@ Follow these steps to install it:
 2. Download and run the Git command line environment installer (as Administrator) to be found here: Git-1.9.4-preview20140929.exe [https://github.com/msysgit/msysgit/releases/download/Git-1.9.4-preview20140929/Git-1.9.4-preview20140929.exe](https://github.com/msysgit/msysgit/releases/download/Git-1.9.4-preview20140929/Git-1.9.4-preview20140929.exe)
 
    1. Keep the pre-selected target path `C:\Program Files\Git` (or on 64bit system: `C:\Program Files (x86)\Git`)
-   2. Change the pre-selected component _Windows Explorer integration_ to _Advanced context menu (git-cheetah plugin)_
+   2. Keep the pre-selected component _Advanced context menu (git-cheetah plugin)_
    3. Change the pre-selected PATH environment setting to _Run Git from the Windows Command Prompt_
-   4. Change the pre-selected SSH executable setting to _Use (Tortoise)Plink_ and browse to the program here: `C:\Program Files\TortoiseGit\bin\TortoisePlink.exe`
+   4. ---This is not available and more and may need to be done after install: Change the pre-selected SSH executable setting to _Use (Tortoise)Plink_ and browse to the program here: `C:\Program Files\TortoiseGit\bin\TortoisePlink.exe`
    5. Keep the pre-selected line ending conversion setting _Checkout Windows-style, commit Unix-style line endings_
 
 ### SSH Key Generation
-In order to get access to the git repositories, any user has to have a SSH-RSA key pair. The public key has to be installed on the git server, the private key must be safely kept on any local host where the git repositories have to be accessed from. The private key can only be used with a secret passphrase, which only the owner will now. The SSH key pair can be used for all SSH based services where key based authentication is supported and/or required, so you only have to generate a key pair once.
+In order to get access to the git repositories, any user has to have a SSH-RSA key pair. The public key has to be installed on the git server, the private key must be safely kept on any local host where the git repositories have to be accessed from. The private key can only be used with a secret passphrase, which only the owner will know. The SSH key pair can be used for all SSH based services where key based authentication is supported and/or required, so you only have to generate a key pair once.
 
 Follow GitHub guide to [generating SSH keys](https://help.github.com/articles/generating-ssh-keys) or troubleshoot [common SSH Problems](https://help.github.com/ssh-issues/).
 
@@ -37,7 +37,7 @@ Alternatively, the SSH key pair can also be generated for instance by PuTTYgen. 
 Click on _Generate_ button and randomly move the mouse around, the wilder the faster the key generation process gets finished! 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/PuTTYgen.png)
 
-Remark: its important to know, that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
+Remark: its important to know that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/PuTTYgen-PublicKey.png)
 
 This line has to have the following format: ssh-rsa _base64-content_ _key-comment_
