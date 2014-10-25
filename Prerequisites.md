@@ -10,14 +10,14 @@ In order to coordinate collaboration and source code versioning we will use Git 
 
 Follow these steps to install it:
 
-1. Download and run the Windows Shell extension TortoiseGit installer (as Administrator) from here: _TortoiseGit-1.8.7.0-32bit.msi_ [http://download.tortoisegit.org/tgit/1.8.7.0/TortoiseGit-1.8.7.0-32bit.msi](http://download.tortoisegit.org/tgit/1.8.7.0/TortoiseGit-1.8.7.0-32bit.msi) or 64bit version: _TortoiseGit-1.8.7.0-64bit.msi_ [http://download.tortoisegit.org/tgit/1.8.7.0/TortoiseGit-1.8.7.0-64bit.msi](http://download.tortoisegit.org/tgit/1.8.7.0/TortoiseGit-1.8.7.0-64bit.msi)
+1. Download and run the Windows Shell extension TortoiseGit installer (as Administrator) from here: _TortoiseGit-1.8.11.0-32bit.msi_ [http://download.tortoisegit.org/tgit/1.8.11.0/TortoiseGit-1.8.11.0-32bit.msi](http://download.tortoisegit.org/tgit/1.8.11.0/TortoiseGit-1.8.11.0-32bit.msi) or 64bit version: _TortoiseGit-1.8.11.0-64bit.msi_ [http://download.tortoisegit.org/tgit/1.8.11.0/TortoiseGit-1.8.1.0-64bit.msi](http://download.tortoisegit.org/tgit/1.8.11.0/TortoiseGit-1.8.11.0-64bit.msi)
 
    1. Keep the pre-selected SSH Client setting TortoiseGitPLink
    2. Keep the pre-selected features settings
    3. Keep the install location C:\Program Files\TortoiseGit
 
 
-2. Download and run the Git command line environment installer (as Administrator) to be found here: Git-1.9.0-preview20140217.exe [http://msysgit.googlecode.com/files/Git-1.9.0-preview20140217.exe](http://msysgit.googlecode.com/files/Git-1.9.0-preview20140217.exe)
+2. Download and run the Git command line environment installer (as Administrator) to be found here: Git-1.9.4-preview20140929.exe [https://github.com/msysgit/msysgit/releases/download/Git-1.9.4-preview20140929/Git-1.9.4-preview20140929.exe](https://github.com/msysgit/msysgit/releases/download/Git-1.9.4-preview20140929/Git-1.9.4-preview20140929.exe)
 
    1. Keep the pre-selected target path `C:\Program Files\Git` (or on 64bit system: `C:\Program Files (x86)\Git`)
    2. Change the pre-selected component _Windows Explorer integration_ to _Advanced context menu (git-cheetah plugin)_
