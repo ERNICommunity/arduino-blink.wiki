@@ -22,7 +22,7 @@ Follow these steps to install it:
    1. Keep the pre-selected target path `C:\Program Files\Git` (or on 64bit system: `C:\Program Files (x86)\Git`)
    2. Keep the pre-selected component _Advanced context menu (git-cheetah plugin)_
    3. Change the pre-selected PATH environment setting to _Run Git from the Windows Command Prompt_
-   4. ---This is not available and more and may need to be done after install: Change the pre-selected SSH executable setting to _Use (Tortoise)Plink_ and browse to the program here: `C:\Program Files\TortoiseGit\bin\TortoisePlink.exe`
+   4. ---This is not available any more and may need to be done after install: Change the pre-selected SSH executable setting to _Use (Tortoise)Plink_ and browse to the program here: `C:\Program Files\TortoiseGit\bin\TortoisePlink.exe`
    5. Keep the pre-selected line ending conversion setting _Checkout Windows-style, commit Unix-style line endings_
 
 ### SSH Key Generation
@@ -37,10 +37,11 @@ Alternatively, the SSH key pair can also be generated for instance by PuTTYgen. 
 Click on _Generate_ button and randomly move the mouse around, the wilder the faster the key generation process gets finished! 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/PuTTYgen.png)
 
-Remark: its important to know that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line!
-![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/PuTTYgen-PublicKey.png)
+Save the private key, providing a passphrase to secure it is optional but highly recommended.
 
-This line has to have the following format: ssh-rsa _base64-content_ _key-comment_
+Select the whole of the upper text field (use scroll bar!) and add to your GitHub account. 
+Remark: its important to know that the public key content (see "Public key for pasting into OpenSSH authorized_keys file" above) is located on one single line! This line has to have the following format: ssh-rsa _base64-content_ _key-comment_
+![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/PuTTYgen-PublicKey.png)
 
 ### Github account
 Create an account on https://github.com
