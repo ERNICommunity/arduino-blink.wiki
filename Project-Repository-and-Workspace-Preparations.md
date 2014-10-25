@@ -39,9 +39,11 @@ In this folder, use the following command...
 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/05_arduino-blink-clone_from_github_own_account_with_TortoiseGit.png)
 
-In the URL field paste the copied URL (`git@github.com:<your-account-name>/arduino-blink.git`)
+In the _URL_ field paste the copied URL (`git@github.com:<your-account-name>/arduino-blink.git`)
 
-**Note: don't forget to tick the _Recursive_ box!**
+Tick the _Recursive_ box (only on projects that use submodules, like this one)
+
+In the _Load PuTTY key_ field, select the private key file you saved before
 
 # Workspace Preparations
 After cloning, run the following batch:
