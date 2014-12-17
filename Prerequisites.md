@@ -10,7 +10,7 @@ In order to coordinate collaboration and source code versioning we will use Git 
 
 Follow these steps to install it:
 
-1. Download and run the Windows Shell extension TortoiseGit installer (as Administrator) from here: _TortoiseGit-1.8.11.0-32bit.msi_ [http://download.tortoisegit.org/tgit/1.8.11.0/TortoiseGit-1.8.11.0-32bit.msi](http://download.tortoisegit.org/tgit/1.8.11.0/TortoiseGit-1.8.11.0-32bit.msi) or 64bit version: _TortoiseGit-1.8.11.0-64bit.msi_ [http://download.tortoisegit.org/tgit/1.8.11.0/TortoiseGit-1.8.1.0-64bit.msi](http://download.tortoisegit.org/tgit/1.8.11.0/TortoiseGit-1.8.11.0-64bit.msi)
+1. Download and run the Windows Shell extension TortoiseGit installer (as Administrator) from here: _TortoiseGit-1.8.12.0-32bit.msi_ [http://download.tortoisegit.org/tgit/1.8.12.0/TortoiseGit-1.8.12.0-32bit.msi](http://download.tortoisegit.org/tgit/1.8.12.0/TortoiseGit-1.8.12.0-32bit.msi) or 64bit version: _TortoiseGit-1.8.12.0-64bit.msi_ [http://download.tortoisegit.org/tgit/1.8.12.0/TortoiseGit-1.8.12.0-64bit.msi](http://download.tortoisegit.org/tgit/1.8.12.0/TortoiseGit-1.8.12.0-64bit.msi)
 
    1. Keep the pre-selected SSH Client setting TortoiseGitPLink
    2. Keep the pre-selected features settings
