@@ -52,12 +52,12 @@ After cloning, run the following batch:
 
 This downloads and installs all needed tools to build this and work on this project using Eclipse CDT together with the Eclipse Arduino Plugin, unless the tools are already installed at the following locations:
 
-* Arduino IDE Version 1.5.2:
+* Arduino IDE Version 1.5.6-rc2:
   
-  `C:\git\arduino-projects\Tools\arduino_revs\arduino-1.5.2`
-* Eclipse Arduino Workbench Version 2014-07-01_13-49-13:
+  `C:\git\arduino-projects\Tools\arduino_revs\arduino-1.5.6-r2`
+* Eclipse Arduino Workbench Version 2014-12-28_02-06-00:
   
-  `C:\git\arduino-projects\Tools\eclipseArduino_revs\win64.2014-07-01_13-49-13\eclipseArduino`
+  `C:\git\arduino-projects\Tools\eclipseArduino_revs\win64.2014-12-28_02-06-00\eclipseArduino`
 
 Don’t get discouraged by an error message popping up potentially, just click OK and ignore it. This is not sorted out yet, but hopefully will be fixed soon.
 
@@ -75,7 +75,7 @@ In the Eclipse Arduino Workbench select the arduino_blink entry in the Project E
 Connect your Arduino board with USB to your computer.
 Bild Device Manager
 If the necessary driver is installed, your device manager identifies the Board like in the picture above as Arduino Mega 2560 (COMXX). Otherwise you have to install the approrpiate usb driver, stored at:
-`C:\git\arduino-projects\Tools\arduino_revs\arduino-1.5.6-r2\drivers
+`C:\git\arduino-projects\arduino-blink\tools\arduino\drivers`
 For 64Bit: dpinst-amd64.exe or dpinst-x86.exe for a 32Bit OS.
 
 ## Edit project properties
@@ -84,7 +84,7 @@ Bild Properties
 Afterwards its necessary to recompile your project with the Verify-Button
 
 ## Setup Serial monitor view
-At the bottom of your IDE you should allready have a Serial monitor view. Otherwise add it with Window->Show View->Others...->Arduino->Serial monitor view
+At the bottom of your IDE you should already have a Serial monitor view. Otherwise add it with Window->Show View->Others...->Arduino->Serial monitor view
 Bild Serial Monitor
 Click on the green plus symbol on the right hand side of the Serial monitor view, to connect it with your Arduino serial port. Configure it with your COM-Port and a baudrate of 115200.
 Bild Settings
