@@ -75,6 +75,7 @@ In the Eclipse Arduino Workbench select the arduino_blink entry in the Project E
 Connect your Arduino board with USB to your computer.
 Bild Device Manager
 If the necessary driver is installed, your device manager identifies the Board like in the picture above as Arduino Mega 2560 (COMXX). Otherwise you have to install the approrpiate usb driver, stored at:
+
 `C:\git\arduino-projects\arduino-blink\tools\arduino\drivers`
 
 For 64Bit: dpinst-amd64.exe or dpinst-x86.exe for a 32Bit OS.
