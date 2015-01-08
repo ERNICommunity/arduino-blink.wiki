@@ -93,7 +93,14 @@ Bild Settings
 ## Upload Sketch 
 For installing your compiled project to your Arduino board, click on the Button "Upload Sketch". 
 Bild uploadSketch
-If shortly after one red LED at your Arduino board is blinking, the upload was successful!
+If the following (or similar) console output is shown, the upload was successful!
+
+    avrdude: verifying ...
+    avrdude: 678 bytes of flash verified
+    
+    avrdude done.  Thank you.
+    
+    C:/git/arduino-projects/arduino-blink/tools/arduino/hardware/tools/avr/bin/avrdude finished
 
 ***
 Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations) - Go back: [Prerequisites](https://github.com/ERNICommunity/arduino-blink/wiki/Prerequisites) - Proceed to the next step: [Application Design](https://github.com/ERNICommunity/arduino-blink/wiki/Application-Design)
