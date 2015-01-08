@@ -69,5 +69,29 @@ In the Eclipse Arduino Workbench select the arduino_blink entry in the Project E
 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/select_proj_and_press_verify.png)
 
+# Run your code on your Arduino board!
+
+## Installing USB driver
+Connect your Arduino board with USB to your computer.
+Bild Device Manager
+If the necessary driver is installed, your device manager identifies the Board like in the picture above as Arduino Mega 2560 (COMXX). Otherwise you have to install the approrpiate usb driver, stored at:
+`C:\git\arduino-projects\Tools\arduino_revs\arduino-1.5.6-r2\drivers
+For 64Bit: dpinst-amd64.exe or dpinst-x86.exe for a 32Bit OS.
+
+## Edit project properties
+With the information of the used COM-Port edit your Arduino project properties. (Project->Properties->Arduino)
+Bild Properties
+Afterwards its necessary to recompile your project with the Verify-Button
+
+## Setup Serial monitor view
+At the bottom of your IDE you should allready have a Serial monitor view. Otherwise add it with Window->Show View->Others...->Arduino->Serial monitor view
+Bild Serial Monitor
+Click on the green plus symbol on the right hand side of the Serial monitor view, to connect it with your Arduino serial port. Configure it with your COM-Port and a baudrate of 115200.
+Bild Settings
+## Upload Sketch 
+For installing your compiled project to your Arduino board, click on the Button "Upload Sketch". 
+Bild uploadSketch
+If shortly after one red LED at your Arduino board is blinking, the upload was successful!
+
 ***
 Go to [Top](https://github.com/ERNICommunity/arduino-blink/wiki/Project-Repository-and-Workspace-Preparations) - Go back: [Prerequisites](https://github.com/ERNICommunity/arduino-blink/wiki/Prerequisites) - Proceed to the next step: [Application Design](https://github.com/ERNICommunity/arduino-blink/wiki/Application-Design)
