@@ -59,13 +59,13 @@ This downloads and installs all needed tools to build this and work on this proj
   
   `C:\git\arduino-projects\Tools\eclipseArduino_revs\win64.2014-12-28_02-06-00\eclipseArduino`
 
-Don’t get discouraged by an error message popping up potentially, just click OK and ignore it. This is not sorted out yet, but hopefully will be fixed soon.
+The workspace is now prepared and the project is built now already.
 
 Run the Eclipse Arduino Workbench with this batch:
 
 `C:\git\arduino-projects\arduino-blink\eclipseArduino.bat`
 
-In the Eclipse Arduino Workbench select the arduino_blink entry in the Project Explorer (on the left-hand side) and press the Verify button, this compiles the project. 
+In the Eclipse Arduino Workbench select the arduino_blink entry in the Project Explorer (on the left-hand side) and press the Verify button, this compiles the project (and the red error icons will disappear). 
 
 ![](https://github.com/ERNICommunity/arduino-blink/wiki/pictures/select_proj_and_press_verify.png)
 
